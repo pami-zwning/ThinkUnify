@@ -29,13 +29,6 @@ The MoT backbone processes a packed sequence of text, ViT understanding tokens, 
 
 ---
 
-## Release Roadmap
-
-- [x] Training and evaluation scripts
-- [x] Data processing / layout instructions (see [Data Download](#data-download))
-- [ ] Training data release (coming soon)
-- [ ] Model weights (coming soon)
-
 ## Main Results
 
 ### General Multimodal Understanding
