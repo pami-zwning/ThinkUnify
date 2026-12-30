@@ -34,6 +34,7 @@ NUM_TIMESTEPS=${NUM_TIMESTEPS:-30}
 
 
 # 7. Q-Former (important for distilled understanding models), enabled in Train and disabled in Eval
+export ENABLE_QFORMER_DISTILL=${ENABLE_QFORMER_DISTILL:-1}
 export ENABLE_QFORMER_DISTILL=${ENABLE_QFORMER_DISTILL:-0}
 export QFORMER_NUM_LAYERS=${QFORMER_NUM_LAYERS:-4}
 export QFORMER_NUM_HEADS=${QFORMER_NUM_HEADS:-16}
@@ -122,6 +123,9 @@ if [ -n "${APG_IMG_ETA}" ]; then
 fi
 
 QFORMER_ARGS=""
+if [ "${ENABLE_QFORMER_DISTILL}" = "1" ]; then
+    QFORMER_ARGS="${QFORMER_ARGS} --enable_qformer_distill"
+fi
 if [ -n "${QFORMER_NUM_LAYERS}" ]; then
     QFORMER_ARGS="${QFORMER_ARGS} --qformer_num_layers ${QFORMER_NUM_LAYERS}"
 fi
