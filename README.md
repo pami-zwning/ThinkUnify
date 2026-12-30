@@ -54,15 +54,6 @@ The MoT backbone processes a packed sequence of text, ViT understanding tokens, 
 
 ---
 
-## Qualitative Results
-
-<p align="center">
-  <img src="assets/interleaved_sample.svg" width="95%"/>
-</p>
-
-Multi-round interleaved generation and understanding. ThinkUnify maintains image quality and reasoning consistency throughout multiple dialogue rounds.
-
----
 
 ## Table of Contents
 
